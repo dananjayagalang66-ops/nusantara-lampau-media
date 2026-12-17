@@ -1,0 +1,383 @@
+{
+ "topic": "Puputan Badung",
+ "audio": "narasi.wav",
+ "music": "music.wav",
+ "duration": 63.2,
+ "scenes": [
+  {
+   "t0": 0,
+   "bg": "maroon",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Kenapa raja Bali memilih maju ke arah peluru?",
+     "highlight": "peluru",
+     "y": 520,
+     "size": 84,
+     "at": 0.1
+    },
+    {
+     "type": "icon",
+     "name": "crown",
+     "y": 960,
+     "scale": 0.9,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "t0": 5.5,
+   "bg": "red",
+   "elements": [
+    {
+     "type": "big",
+     "text": "PUPUTAN",
+     "y": 560,
+     "size": 150,
+     "at": 5.6
+    },
+    {
+     "type": "card",
+     "light": true,
+     "title": "pu\u00b7pu\u00b7tan",
+     "sub": "(bahasa Bali) bertempur habis-habisan",
+     "y": 660,
+     "h": 300,
+     "at": 8.3
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "bg": "navy",
+   "elements": [
+    {
+     "type": "big",
+     "text": "1904",
+     "y": 540,
+     "size": 170,
+     "at": 14.1
+    },
+    {
+     "type": "card",
+     "title": "Kapal Sri Kumala",
+     "sub": "kandas di Pantai Sanur",
+     "y": 610,
+     "h": 220,
+     "tsize": 58,
+     "at": 16.6
+    },
+    {
+     "type": "icon",
+     "name": "ship",
+     "y": 945,
+     "scale": 0.75,
+     "at": 17.0
+    }
+   ]
+  },
+  {
+   "t0": 20.4,
+   "bg": "brown",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Belanda menuduh rakyat menjarahnya",
+     "highlight": "menjarahnya",
+     "y": 480,
+     "size": 74,
+     "at": 20.5
+    },
+    {
+     "type": "icon",
+     "name": "letter",
+     "y": 840,
+     "scale": 0.9,
+     "at": 22.8
+    },
+    {
+     "type": "italic",
+     "text": "lalu menuntut ganti rugi",
+     "y": 1030,
+     "size": 52,
+     "at": 23.2
+    }
+   ]
+  },
+  {
+   "t0": 25.2,
+   "bg": "red",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Raja Badung menolak",
+     "highlight": "menolak",
+     "y": 450,
+     "size": 72,
+     "at": 25.3
+    },
+    {
+     "type": "big",
+     "text": "20 SEPTEMBER 1906",
+     "y": 700,
+     "size": 84,
+     "at": 27.8
+    },
+    {
+     "type": "icon",
+     "name": "cannon",
+     "y": 950,
+     "scale": 0.95,
+     "at": 30.7
+    }
+   ]
+  },
+  {
+   "t0": 33.9,
+   "bg": "maroon",
+   "elements": [
+    {
+     "type": "timeline",
+     "y": 420,
+     "rows": [
+      {
+       "date": "14 Sep",
+       "text": "Belanda mendarat di Sanur",
+       "at": 34.0
+      },
+      {
+       "date": "20 Sep",
+       "text": "Denpasar dihujani meriam",
+       "at": 34.6
+      },
+      {
+       "date": "20 Sep",
+       "text": "Raja & rakyat keluar puri",
+       "at": 38.6
+      }
+     ]
+    },
+    {
+     "type": "italic",
+     "text": "berpakaian putih",
+     "y": 870,
+     "size": 56,
+     "rgb": [
+      0.93,
+      0.74,
+      0.33
+     ],
+     "at": 39.8
+    },
+    {
+     "type": "people",
+     "y": 1070,
+     "n": 9,
+     "at": 40.0,
+     "march": 6
+    }
+   ]
+  },
+  {
+   "t0": 43.7,
+   "bg": "night",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Badung bukan satu-satunya",
+     "y": 470,
+     "size": 74,
+     "at": 43.8
+    },
+    {
+     "type": "timeline",
+     "y": 590,
+     "rows": [
+      {
+       "date": "1906",
+       "text": "Puputan Badung",
+       "at": 44.0
+      },
+      {
+       "date": "1908",
+       "text": "Puputan Klungkung",
+       "at": 46.2
+      },
+      {
+       "date": "1946",
+       "text": "Puputan Margarana",
+       "at": 49.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 54.7,
+   "bg": "gold",
+   "elements": [
+    {
+     "type": "italic",
+     "text": "Bagi mereka, kehormatan lebih berharga dari nyawa.",
+     "y": 540,
+     "size": 64,
+     "at": 54.8
+    },
+    {
+     "type": "people",
+     "y": 1040,
+     "n": 7,
+     "at": 55.2,
+     "fade_at": 56.5
+    }
+   ]
+  },
+  {
+   "t0": 59.1,
+   "bg": "maroon",
+   "elements": [
+    {
+     "type": "logo",
+     "src": "logo.png",
+     "y": 420,
+     "size": 440,
+     "at": 59.1
+    },
+    {
+     "type": "title",
+     "text": "Ikuti Nusantara Lampau",
+     "y": 990,
+     "size": 66,
+     "at": 59.5
+    }
+   ]
+  }
+ ],
+ "subs": [
+  [
+   0.0,
+   2.3,
+   "Kenapa seorang raja Bali"
+  ],
+  [
+   2.3,
+   3.86,
+   "memilih maju ke arah peluru"
+  ],
+  [
+   3.86,
+   5.5,
+   "daripada menyerah?"
+  ],
+  [
+   5.5,
+   8.3,
+   "Namanya puputan."
+  ],
+  [
+   8.36,
+   11.1,
+   "Artinya, bertempur habis-habisan,"
+  ],
+  [
+   11.1,
+   13.8,
+   "sampai titik darah penghabisan."
+  ],
+  [
+   14.0,
+   16.6,
+   "Tahun 1904,"
+  ],
+  [
+   16.6,
+   19.0,
+   "kapal dagang Sri Kumala"
+  ],
+  [
+   19.0,
+   20.35,
+   "kandas di Pantai Sanur."
+  ],
+  [
+   20.4,
+   22.8,
+   "Belanda menuduh rakyat menjarahnya,"
+  ],
+  [
+   22.8,
+   25.1,
+   "lalu menuntut ganti rugi."
+  ],
+  [
+   25.2,
+   27.7,
+   "Raja Badung menolak."
+  ],
+  [
+   27.8,
+   30.6,
+   "20 September 1906,"
+  ],
+  [
+   30.7,
+   33.6,
+   "Denpasar dihujani meriam."
+  ],
+  [
+   33.9,
+   36.45,
+   "Raja I Gusti Ngurah Made Agung,"
+  ],
+  [
+   36.45,
+   38.6,
+   "bersama keluarga dan rakyatnya,"
+  ],
+  [
+   38.6,
+   41.4,
+   "keluar dari puri berpakaian putih,"
+  ],
+  [
+   41.4,
+   43.5,
+   "lalu maju melawan."
+  ],
+  [
+   43.7,
+   46.15,
+   "Badung bukan satu-satunya."
+  ],
+  [
+   46.15,
+   49.4,
+   "Klungkung menyusul pada tahun 1908,"
+  ],
+  [
+   49.4,
+   52.4,
+   "lalu tahun '46, I Gusti Ngurah Rai"
+  ],
+  [
+   52.4,
+   54.5,
+   "dan pasukannya gugur di Margarana."
+  ],
+  [
+   54.7,
+   56.1,
+   "Bagi mereka,"
+  ],
+  [
+   56.1,
+   58.9,
+   "kehormatan lebih berharga dari nyawa."
+  ],
+  [
+   59.1,
+   63.2,
+   "Ikuti akun ini untuk kisah sejarah berikutnya."
+  ]
+ ]
+}
