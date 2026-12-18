@@ -6,6 +6,27 @@
     "video": "videos/2026-12-17-puputan-badung.mp4",
     "instagram": "https://www.instagram.com/reel/DhB73mXopqC/",
     "youtube": "https://youtube.com/shorts/vUIXNRd5Gws",
-    "facebook": "https://www.facebook.com/reel/1156822140686042"
+    "facebook": "https://www.facebook.com/reel/1156822140686042",
+    "format": "a. kisah naratif",
+    "palet": "merah tua-emas (maroon/red)",
+    "suara_tts": "Charon",
+    "penutup": "(1) pertanyaan: Kisah lampau apa lagi..."
+  },
+  {
+    "tanggal": "2026-12-18",
+    "no": 5,
+    "topik": "Sriwijaya, penguasa Selat Malaka",
+    "format": "b. 5 fakta yang jarang diketahui (bernomor di layar)",
+    "kail": "pernyataan berlawanan dengan anggapan umum: 'Selama ratusan tahun, nama Sriwijaya hilang dari ingatan.'",
+    "palet": "biru-perak laut (ocean/deep/teal/slate, aksen aqua), judul serif Lora, transisi sapuan ombak, pola garis ombak, peta skematik buatan sendiri",
+    "suara_tts": "Orus",
+    "musik": "music.py gaya 'laut': ambient lembut + petikan metalofon laras slendro ~76 bpm + pukulan gong di pergantian adegan",
+    "penutup": "(4) pertanyaan pendapat: 'Menurut kalian, kenapa nama sebesar Sriwijaya bisa terlupakan?'",
+    "durasi_detik": 81.8,
+    "video": "videos/2026-12-18-sriwijaya-lima-fakta.mp4",
+    "instagram": "https://www.instagram.com/reel/DhFe4j7heRL/",
+    "facebook": "https://www.facebook.com/reel/1946578893387743",
+    "youtube": null,
+    "catatan_youtube": "Unggah gagal 2x: Karyawan menolak URL GitHub sebagai s3key (file harus diunggah dari project ini)"
   }
 ]
