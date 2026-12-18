@@ -26,7 +26,7 @@
     "video": "videos/2026-12-18-sriwijaya-lima-fakta.mp4",
     "instagram": "https://www.instagram.com/reel/DhFe4j7heRL/",
     "facebook": "https://www.facebook.com/reel/1946578893387743",
-    "youtube": null,
-    "catatan_youtube": "Unggah gagal 2x: Karyawan menolak URL GitHub sebagai s3key (file harus diunggah dari project ini)"
+    "youtube": "https://youtube.com/shorts/iRhZTpCncCk",
+    "catatan_youtube": "Diunggah manual oleh Pak Galang via YouTube Studio; judul/deskripsi/tag/kategori diisi lewat Karyawan (YOUTUBE_UPDATE_VIDEO). Unggah otomatis via Karyawan menolak file dari luar (403 s3key)."
   }
 ]
