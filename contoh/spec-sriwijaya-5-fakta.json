@@ -1,0 +1,586 @@
+{
+ "topic": "Sriwijaya",
+ "audio": "narasi.wav",
+ "music": "music.wav",
+ "duration": 78.2,
+ "accent": [
+  0.62,
+  0.88,
+  0.92
+ ],
+ "hlbg": [
+  0.05,
+  0.38,
+  0.46
+ ],
+ "cardbg": [
+  0.03,
+  0.11,
+  0.15
+ ],
+ "title_font": "serif",
+ "transition": "wipe",
+ "pattern": "waves",
+ "dust": false,
+ "scenes": [
+  {
+   "t0": 0,
+   "bg": "ocean",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Nama yang hilang dari ingatan",
+     "highlight": "hilang",
+     "y": 470,
+     "size": 80,
+     "at": 0.1
+    },
+    {
+     "type": "map",
+     "y": 585,
+     "px": 22,
+     "at": 1.2,
+     "dots": [
+      [
+       104.75,
+       -2.98,
+       "Palembang"
+      ]
+     ],
+     "labels": [
+      [
+       94.2,
+       7.0,
+       "Selat Malaka",
+       0
+      ]
+     ],
+     "lsize": 26
+    }
+   ]
+  },
+  {
+   "t0": 7.7,
+   "bg": "deep",
+   "elements": [
+    {
+     "type": "big",
+     "text": "5 FAKTA",
+     "y": 690,
+     "size": 170,
+     "at": 7.75
+    },
+    {
+     "type": "italic",
+     "text": "yang jarang diketahui tentang Sriwijaya",
+     "y": 820,
+     "size": 54,
+     "at": 8.3
+    }
+   ]
+  },
+  {
+   "t0": 9.85,
+   "bg": "teal",
+   "elements": [
+    {
+     "type": "numbadge",
+     "n": 1,
+     "y": 480,
+     "at": 9.9
+    },
+    {
+     "type": "big",
+     "text": "1918",
+     "y": 760,
+     "size": 170,
+     "at": 11.9
+    },
+    {
+     "type": "card",
+     "title": "George Cœdès",
+     "sub": "Sriwijaya = nama kerajaan, bukan nama raja",
+     "y": 810,
+     "h": 290,
+     "w": 940,
+     "tsize": 56,
+     "at": 15.3
+    }
+   ]
+  },
+  {
+   "t0": 22.65,
+   "bg": "slate",
+   "elements": [
+    {
+     "type": "numbadge",
+     "n": 2,
+     "y": 480,
+     "at": 22.7
+    },
+    {
+     "type": "card",
+     "title": "Prasasti Kedukan Bukit",
+     "sub": "bertarikh 605 Saka",
+     "y": 610,
+     "h": 230,
+     "tsize": 54,
+     "at": 23.5
+    },
+    {
+     "type": "big",
+     "text": "20.000",
+     "y": 1000,
+     "size": 150,
+     "at": 29.5
+    },
+    {
+     "type": "italic",
+     "text": "dua laksa tentara",
+     "y": 1075,
+     "size": 44,
+     "at": 30.4
+    }
+   ]
+  },
+  {
+   "t0": 32.65,
+   "bg": "ocean",
+   "elements": [
+    {
+     "type": "icon",
+     "name": "stone",
+     "y": 590,
+     "scale": 0.95,
+     "at": 32.7
+    },
+    {
+     "type": "card",
+     "title": "Tepi Sungai Tatang, Palembang",
+     "sub": "salah satu tulisan Melayu Kuno tertua",
+     "y": 810,
+     "h": 240,
+     "w": 940,
+     "tsize": 46,
+     "at": 33.6
+    }
+   ]
+  },
+  {
+   "t0": 38.35,
+   "bg": "teal",
+   "elements": [
+    {
+     "type": "numbadge",
+     "n": 3,
+     "y": 480,
+     "at": 38.4
+    },
+    {
+     "type": "icon",
+     "name": "tree",
+     "y": 770,
+     "scale": 0.65,
+     "at": 39.2
+    },
+    {
+     "type": "card",
+     "light": true,
+     "title": "Prasasti Talang Tuo",
+     "sub": "taman Sriksetra untuk semua makhluk",
+     "y": 870,
+     "h": 230,
+     "w": 940,
+     "tsize": 52,
+     "at": 40.2
+    }
+   ]
+  },
+  {
+   "t0": 45.45,
+   "bg": "deep",
+   "elements": [
+    {
+     "type": "numbadge",
+     "n": 4,
+     "y": 480,
+     "at": 45.5
+    },
+    {
+     "type": "icon",
+     "name": "lontar",
+     "y": 690,
+     "scale": 0.8,
+     "at": 46.4
+    },
+    {
+     "type": "big",
+     "text": "671",
+     "y": 930,
+     "size": 140,
+     "at": 49.9
+    },
+    {
+     "type": "italic",
+     "text": "I-Tsing: lebih dari 1.000 biksu",
+     "y": 1040,
+     "size": 46,
+     "at": 51.8
+    }
+   ]
+  },
+  {
+   "t0": 54.45,
+   "bg": "slate",
+   "elements": [
+    {
+     "type": "numbadge",
+     "n": 5,
+     "y": 480,
+     "at": 54.5
+    },
+    {
+     "type": "big",
+     "text": "1025",
+     "y": 760,
+     "size": 160,
+     "at": 57.7
+    },
+    {
+     "type": "fleet",
+     "y": 900,
+     "at": 59.3
+    },
+    {
+     "type": "italic",
+     "text": "armada Rajendra Chola dari India selatan",
+     "y": 1095,
+     "size": 40,
+     "at": 60.0
+    }
+   ]
+  },
+  {
+   "t0": 64.4,
+   "bg": "deep",
+   "elements": [
+    {
+     "type": "title",
+     "text": "Kenapa ini penting?",
+     "highlight": "penting",
+     "y": 460,
+     "size": 76,
+     "at": 64.45
+    },
+    {
+     "type": "map",
+     "y": 540,
+     "px": 20,
+     "at": 65.6,
+     "route_at": 66.2,
+     "route": [
+      [
+       94,
+       6.5
+      ],
+      [
+       97.5,
+       5.6
+      ],
+      [
+       100.6,
+       3.0
+      ],
+      [
+       103.8,
+       1.0
+      ],
+      [
+       106.5,
+       3.5
+      ],
+      [
+       112,
+       8
+      ],
+      [
+       117,
+       10.8
+      ]
+     ],
+     "ends": [
+      [
+       96.0,
+       8.8,
+       "India"
+      ],
+      [
+       114,
+       9.6,
+       "Tiongkok"
+      ]
+     ],
+     "dots": [
+      [
+       104.75,
+       -2.98,
+       "Palembang"
+      ]
+     ]
+    },
+    {
+     "type": "italic",
+     "text": "Laut bukan pemisah, melainkan jalan.",
+     "y": 1035,
+     "size": 50,
+     "at": 71.6
+    }
+   ]
+  },
+  {
+   "t0": 74.3,
+   "bg": "ocean",
+   "elements": [
+    {
+     "type": "logo",
+     "src": "logo.png",
+     "size": 330,
+     "y": 420,
+     "at": 74.35
+    },
+    {
+     "type": "title",
+     "text": "Kisah lampau apa lagi yang mau kalian dengar?",
+     "highlight": "kalian",
+     "y": 880,
+     "size": 62,
+     "at": 74.6
+    },
+    {
+     "type": "italic",
+     "text": "Tulis di komentar",
+     "y": 1080,
+     "size": 48,
+     "at": 76.4
+    }
+   ]
+  }
+ ],
+ "subs": [
+  [
+   0.0,
+   1.64,
+   "Selama ratusan tahun,"
+  ],
+  [
+   1.66,
+   3.98,
+   "nama Sriwijaya hilang dari ingatan."
+  ],
+  [
+   4.0,
+   5.66,
+   "Padahal kerajaan ini pernah menguasai"
+  ],
+  [
+   5.68,
+   7.53,
+   "jalur laut Selat Malaka."
+  ],
+  [
+   7.8,
+   9.94,
+   "Ini lima fakta yang jarang diketahui."
+  ],
+  [
+   9.96,
+   10.76,
+   "Satu."
+  ],
+  [
+   10.78,
+   13.85,
+   "Namanya baru ditemukan kembali tahun 1918."
+  ],
+  [
+   14.28,
+   16.34,
+   "Sejarawan Prancis, George Cœdès,"
+  ],
+  [
+   16.36,
+   18.64,
+   "membaca prasasti di Sumatra dan menyimpulkan:"
+  ],
+  [
+   18.66,
+   20.8,
+   "Sriwijaya adalah nama kerajaan,"
+  ],
+  [
+   20.82,
+   22.57,
+   "bukan nama seorang raja."
+  ],
+  [
+   22.76,
+   23.39,
+   "Dua."
+  ],
+  [
+   23.58,
+   25.02,
+   "Prasasti Kedukan Bukit,"
+  ],
+  [
+   25.04,
+   26.64,
+   "bertarikh 605 Saka,"
+  ],
+  [
+   26.66,
+   28.22,
+   "mencatat perjalanan suci"
+  ],
+  [
+   28.24,
+   30.44,
+   "Dapunta Hiyang bersama dua laksa,"
+  ],
+  [
+   30.46,
+   32.76,
+   "atau 20.000 tentara."
+  ],
+  [
+   32.78,
+   34.86,
+   "Batu ini ditemukan di tepi Sungai Tatang, Palembang,"
+  ],
+  [
+   34.88,
+   36.58,
+   "dan termasuk tulisan berbahasa"
+  ],
+  [
+   36.6,
+   38.15,
+   "Melayu Kuno tertua."
+  ],
+  [
+   38.48,
+   39.15,
+   "Tiga."
+  ],
+  [
+   39.26,
+   41.46,
+   "Setahun kemudian, Prasasti Talang Tuo"
+  ],
+  [
+   41.48,
+   43.38,
+   "mencatat pembuatan taman Sriksetra,"
+  ],
+  [
+   43.4,
+   45.56,
+   "untuk kebaikan semua makhluk."
+  ],
+  [
+   45.58,
+   46.36,
+   "Empat."
+  ],
+  [
+   46.38,
+   48.24,
+   "Sriwijaya juga pusat belajar."
+  ],
+  [
+   48.26,
+   49.93,
+   "Biksu Tiongkok, I-Tsing,"
+  ],
+  [
+   49.96,
+   51.58,
+   "datang tahun 671,"
+  ],
+  [
+   51.6,
+   54.19,
+   "dan mencatat lebih dari seribu biksu di sana."
+  ],
+  [
+   54.58,
+   55.45,
+   "Lima."
+  ],
+  [
+   55.62,
+   57.69,
+   "Kekuatannya dihantam dari seberang laut."
+  ],
+  [
+   57.74,
+   59.25,
+   "Tahun 1025,"
+  ],
+  [
+   59.32,
+   60.6,
+   "armada Raja Rajendra Chola"
+  ],
+  [
+   60.62,
+   61.98,
+   "dari India selatan menyerang,"
+  ],
+  [
+   62.0,
+   64.23,
+   "dan menawan raja Sriwijaya."
+  ],
+  [
+   64.54,
+   65.61,
+   "Kenapa ini penting?"
+  ],
+  [
+   65.76,
+   67.56,
+   "Lebih dari seribu tahun lalu,"
+  ],
+  [
+   67.58,
+   69.24,
+   "Nusantara sudah menjadi simpul dagang"
+  ],
+  [
+   69.26,
+   71.69,
+   "dan ilmu antara India dan Tiongkok."
+  ],
+  [
+   71.74,
+   72.92,
+   "Laut bukan pemisah,"
+  ],
+  [
+   72.94,
+   73.99,
+   "melainkan jalan."
+  ],
+  [
+   74.42,
+   76.45,
+   "Kisah lampau apa lagi yang mau kalian dengar?"
+  ],
+  [
+   76.48,
+   77.43,
+   "Tulis di komentar."
+  ]
+ ]
+}
