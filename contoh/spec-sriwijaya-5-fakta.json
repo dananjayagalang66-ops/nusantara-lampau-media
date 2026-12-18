@@ -1,8 +1,8 @@
 {
  "topic": "Sriwijaya",
- "audio": "narasi.wav",
+ "audio": "narasi2.wav",
  "music": "music.wav",
- "duration": 78.2,
+ "duration": 81.8,
  "accent": [
   0.62,
   0.88,
@@ -350,18 +350,18 @@
     },
     {
      "type": "title",
-     "text": "Kisah lampau apa lagi yang mau kalian dengar?",
-     "highlight": "kalian",
-     "y": 880,
+     "text": "Kenapa nama sebesar Sriwijaya bisa terlupakan?",
+     "highlight": "terlupakan",
+     "y": 870,
      "size": 62,
-     "at": 74.6
+     "at": 75.8
     },
     {
      "type": "italic",
-     "text": "Tulis di komentar",
+     "text": "Tulis pendapat kalian di komentar",
      "y": 1080,
-     "size": 48,
-     "at": 76.4
+     "size": 46,
+     "at": 79.2
     }
    ]
   }
@@ -573,14 +573,14 @@
    "melainkan jalan."
   ],
   [
-   74.42,
-   76.45,
-   "Kisah lampau apa lagi yang mau kalian dengar?"
+   74.52,
+   78.89,
+   "Menurut kalian, kenapa nama sebesar Sriwijaya bisa terlupakan?"
   ],
   [
-   76.48,
-   77.43,
-   "Tulis di komentar."
+   79.26,
+   80.81,
+   "Tulis pendapat kalian di komentar."
   ]
  ]
 }
